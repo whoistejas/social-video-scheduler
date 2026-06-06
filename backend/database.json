@@ -1,0 +1,138 @@
+{
+  "queue": [],
+  "history": [
+    {
+      "id": "1779897611534-282372236",
+      "fileName": "How NASA Found 12 Copies of Same Galaxy.mp4",
+      "videoPath": "C:\\Users\\ojastejas\\.gemini\\antigravity\\scratch\\social-video-scheduler\\backend\\uploads\\1779897610548-89391770.mp4",
+      "videoUrl": "/uploads/1779897610548-89391770.mp4",
+      "size": 72389783,
+      "addedAt": "2026-05-27T16:00:11.534Z",
+      "platforms": [
+        {
+          "name": "youtube",
+          "enabled": true,
+          "title": "How NASA Found 12 Copies of Same Galaxy",
+          "description": "Check out my scheduled video!",
+          "privacy": "private",
+          "tags": "vlog, shorts, schedule"
+        },
+        {
+          "name": "instagram",
+          "enabled": true,
+          "caption": "New reel dropping! #fyp #viral #shorts"
+        }
+      ],
+      "publishedAt": "2026-05-27T16:01:43.839Z",
+      "results": {
+        "postedAt": "2026-05-27T16:01:39.820Z",
+        "platforms": {
+          "youtube": {
+            "success": true,
+            "url": "https://www.youtube.com/watch?v=9f45hohd09b",
+            "details": {
+              "name": "youtube",
+              "enabled": true,
+              "title": "How NASA Found 12 Copies of Same Galaxy",
+              "description": "Check out my scheduled video!",
+              "privacy": "private",
+              "tags": "vlog, shorts, schedule"
+            }
+          },
+          "instagram": {
+            "success": true,
+            "url": "https://www.instagram.com/reel/nelhi2mac7g",
+            "details": {
+              "name": "instagram",
+              "enabled": true,
+              "caption": "New reel dropping! #fyp #viral #shorts"
+            }
+          }
+        }
+      },
+      "mode": "simulated"
+    }
+  ],
+  "settings": {
+    "intervalMinutes": 1,
+    "isEnabled": true,
+    "mode": "simulated",
+    "nextPostTime": null,
+    "apiKeys": {
+      "youtube": {
+        "clientId": "",
+        "clientSecret": "",
+        "refreshToken": ""
+      },
+      "reddit": {
+        "clientId": "",
+        "clientSecret": "",
+        "username": "",
+        "password": ""
+      },
+      "meta": {
+        "instagramPageId": "",
+        "facebookPageId": "",
+        "pageAccessToken": ""
+      }
+    }
+  },
+  "logs": [
+    {
+      "id": "1779897703839-2rq95wtrq",
+      "timestamp": "2026-05-27T16:01:43.839Z",
+      "message": "Post queue processing finished.",
+      "type": "info",
+      "platform": "system"
+    },
+    {
+      "id": "1779897703838-cr8pfmzye",
+      "timestamp": "2026-05-27T16:01:43.838Z",
+      "message": "[SIMULATION] Successfully posted to INSTAGRAM! Link: https://www.instagram.com/reel/nelhi2mac7g",
+      "type": "success",
+      "platform": "instagram"
+    },
+    {
+      "id": "1779897701829-90s3gsqzv",
+      "timestamp": "2026-05-27T16:01:41.829Z",
+      "message": "[SIMULATION] Uploading \"How NASA Found 12 Copies of Same Galaxy.mp4\" to INSTAGRAM...",
+      "type": "info",
+      "platform": "instagram"
+    },
+    {
+      "id": "1779897701828-n1fzvy3od",
+      "timestamp": "2026-05-27T16:01:41.828Z",
+      "message": "[SIMULATION] Successfully posted to YOUTUBE! Link: https://www.youtube.com/watch?v=9f45hohd09b",
+      "type": "success",
+      "platform": "youtube"
+    },
+    {
+      "id": "1779897699820-p3b0vmt2g",
+      "timestamp": "2026-05-27T16:01:39.820Z",
+      "message": "[SIMULATION] Uploading \"How NASA Found 12 Copies of Same Galaxy.mp4\" to YOUTUBE...",
+      "type": "info",
+      "platform": "youtube"
+    },
+    {
+      "id": "1779897699819-1jyar2ulv",
+      "timestamp": "2026-05-27T16:01:39.819Z",
+      "message": "Processing queue item: \"How NASA Found 12 Copies of Same Galaxy.mp4\" for publishing...",
+      "type": "info",
+      "platform": "system"
+    },
+    {
+      "id": "1779897637841-sig4pa282",
+      "timestamp": "2026-05-27T16:00:37.841Z",
+      "message": "Scheduler toggled ON",
+      "type": "success",
+      "platform": "system"
+    },
+    {
+      "id": "1779897611534-2plqj4cfh",
+      "timestamp": "2026-05-27T16:00:11.534Z",
+      "message": "Uploaded video: \"How NASA Found 12 Copies of Same Galaxy.mp4\" added to queue position #1",
+      "type": "info",
+      "platform": "system"
+    }
+  ]
+}
